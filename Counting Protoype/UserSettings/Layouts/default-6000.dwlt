@@ -1182,7 +1182,7 @@ MonoBehaviour:
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -19968
+      - m_Data: -45186
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1256,8 +1256,7 @@ MonoBehaviour:
     m_ShowAllHits: 0
     m_SkipHidden: 0
     m_SearchArea: 1
-    m_Folders:
-    - Assets
+    m_Folders: []
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1268,8 +1267,8 @@ MonoBehaviour:
   m_StartGridSize: 64
   m_LastFolders: []
   m_LastFoldersGridSize: -1
-  m_LastProjectPath: C:\Users\Jacob Muse\Desktop\Create With Unity\prototype-4-jmuse2027-code\My
-    project (1)
+  m_LastProjectPath: C:\Users\Jacob Muse\Desktop\Create With Unity\CountingPrototype-JacobM\Counting
+    Protoype
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
@@ -1312,7 +1311,7 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 54332
+    - m_Data: 61068
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
