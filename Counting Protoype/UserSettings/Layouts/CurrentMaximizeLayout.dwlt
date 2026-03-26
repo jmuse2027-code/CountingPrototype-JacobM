@@ -25,7 +25,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 21715
+  controlID: 1471
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -584,9 +584,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 2.2321086, y: 4.5479236, z: -8.068864}
+    m_Target: {x: 1.6902608, y: 6.6243753, z: -8.772192}
     speed: 2
-    m_Value: {x: 2.2321086, y: 4.5479236, z: -8.068864}
+    m_Value: {x: 1.6902608, y: 6.6243753, z: -8.772192}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -632,13 +632,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: -0.43765655, y: 0.55766165, z: -0.4480424, w: -0.54478115}
+    m_Target: {x: -0.31009012, y: 0.66966164, z: -0.56671053, w: -0.36646178}
     speed: 2
-    m_Value: {x: -0.4374965, y: 0.55749816, z: -0.4465366, w: -0.546258}
+    m_Value: {x: -0.31093088, y: 0.6690919, z: -0.56622845, w: -0.36745524}
   m_Size:
-    m_Target: 12.124355
+    m_Target: 12.124356
     speed: 2
-    m_Value: 12.124355
+    m_Value: 12.124356
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -696,7 +696,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 21744
+  controlID: 1591
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -717,8 +717,8 @@ MonoBehaviour:
     y: 0
     width: 400
     height: 410
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 7}
   m_Panes:
   - {fileID: 7}
@@ -764,24 +764,20 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 165}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: -91618
+      - m_Data: 61592
       m_LastClickedID:
-        m_Data: -91618
+        m_Data: 61592
       m_ExpandedIDs:
-      - m_Data: -91418
-      - m_Data: -61596
-      - m_Data: -56492
-      - m_Data: -54460
-      - m_Data: -47036
-      - m_Data: -45186
-      - m_Data: 61206
-      - m_Data: 61606
+      - m_Data: -46504
+      - m_Data: -45328
+      - m_Data: 61418
+      - m_Data: 61424
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: 
-        m_OriginalName: 
+        m_Name: Main Camera
+        m_OriginalName: Main Camera
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -789,10 +785,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: 0
+          m_Data: 61592
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 11
+        m_OriginalEventType: 0
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 6}
@@ -878,7 +874,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets/Scripts
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -902,10 +898,8 @@ MonoBehaviour:
       m_Data: 54272
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 61068
-    - m_Data: 61146
-    - m_Data: 61656
-    - m_Data: 61666
+    - m_Data: 61264
+    - m_Data: 61306
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -934,19 +928,17 @@ MonoBehaviour:
   m_AssetTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: -91618
+    - m_Data: 61592
     m_LastClickedID:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 61068
-    - m_Data: 61146
-    - m_Data: 61656
-    - m_Data: 61666
+    - m_Data: 61264
+    - m_Data: 61314
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: RotateCamera
+      m_OriginalName: RotateCamera
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -954,10 +946,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 0
+        m_Data: 41296
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 8}
@@ -970,8 +962,8 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: -91618
-    m_LastClickedInstanceID: -91618
+    - m_Data: 61592
+    m_LastClickedInstanceID: 61592
     m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -1022,8 +1014,8 @@ MonoBehaviour:
     y: 0
     width: 451
     height: 933
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 11}
   m_Panes:
   - {fileID: 11}
